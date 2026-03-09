@@ -1,6 +1,6 @@
 <!-- Ultra-Stylish Animated Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=34&pause=1000&color=0ED8F7&width=720&lines=%F0%9F%91%8B+Hey,+I'm+Ananth+Surampudi!;%F0%9F%92%BB+Full-Stack+Engineer+%7C+Cloud+%7C+AI/ML+Innovator;%F0%9F%9A%80+Shaping+the+Future+with+Tech+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=34&pause=1000&color=00D9FF&width=720&lines=%F0%9F%91%8B+Hey,+I'm+Ananth+Surampudi!;🤖+GenAI+Developer+%7C+AI+Full+Stack+Engineer;%F0%9F%9A%80+Building+Intelligent+Systems+at+Scale" alt="Typing SVG" />
 </p>
 
 ---
@@ -13,16 +13,16 @@
 <tr>
 <td valign="top" width="50%">
 <ul>
-  <li>⚡ <b>Full Stack Specialist</b>: From UI/UX to backend, APIs to cloud infra.</li>
-  <li>🌌 <b>Cloud-Native Enthusiast</b>: AWS, Docker, Kubernetes, Terraform.</li>
-  <li>🧠 <b>AI/ML Explorer</b>: TensorFlow, PyTorch, OpenAI.</li>
+  <li>🤖 <b>GenAI Specialist</b>: LLMs, RAG systems, prompt engineering, fine-tuning.</li>
+  <li>🧠 <b>AI/ML Engineer</b>: ML pipelines, model optimization, production inference.</li>
+  <li>⚡ <b>Full Stack AI</b>: End-to-end AI solutions from data to deployment.</li>
 </ul>
 </td>
 <td valign="top" width="50%">
 <ul>
-  <li>🛠️ <b>DevOps Automator</b>: CI/CD pipelines, infra as code, observability.</li>
-  <li>🚀 <b>Performance Obsessed</b>: Real-time systems, caching, microservices.</li>
-  <li>💬 <b>Open Source</b>: Passionate about sharing, docs, tooling.</li>
+  <li>☁️ <b>Cloud-Native Architect</b>: Scalable AI infrastructure, MLOps, containerization.</li>
+  <li>🔌 <b>API & Integration Expert</b>: REST, GraphQL, LLM APIs, real-time services.</li>
+  <li>📊 <b>Data-Driven Developer</b>: ETL pipelines, feature engineering, analytics.</li>
 </ul>
 </td>
 </tr>
@@ -31,82 +31,73 @@
 
 ---
 
-## 🦄 Tech Stack & Skills  
+## 🤖 Tech Stack & Skills  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,cpp,react,nextjs,nodejs,express,spring,fastapi,redux,tailwind" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,linux,nginx,githubactions,jenkins,postgres,mongodb,redis,elasticsearch,dynamodb" /><br/>
-  <img src="https://skillicons.dev/icons?i=kafka,rabbitmq,graphql,tensorflow,pytorch,openai,git,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,react,nextjs,nodejs" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,kubernetes,aws,git,vscode" />
 </p>
 
 <div align="center">
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🔥 Programming  
-- Java, JavaScript, TypeScript, Python, C++  
-- Spring Boot, Express.js, FastAPI, Node.js  
-
-</td>
-<td width="33%" valign="top">
-
-### ⚡ Web & APIs  
-- React.js, Next.js, Redux Toolkit, Tailwind CSS  
-- REST, GraphQL, WebSockets, Socket.IO  
+### 🧠 GenAI & LLM Technologies  
+- **LLM Frameworks**: LangChain, LlamaIndex, Haystack  
+- **Model Integration**: OpenAI, Anthropic, Hugging Face, Mistral  
+- **Advanced Techniques**: RAG, prompt engineering, fine-tuning, few-shot learning  
+- **Vector Databases**: Pinecone, Weaviate, Chroma, Milvus  
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+### 🔥 Core AI/ML Stack  
+- **Deep Learning**: PyTorch, TensorFlow, JAX  
+- **ML Libraries**: scikit-learn, XGBoost, Pandas, NumPy  
+- **Computer Vision**: YOLO, OpenCV, Pillow  
+- **NLP**: NLTK, spaCy, Transformers  
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Full Stack & Backend  
+- **Languages**: Python, JavaScript, TypeScript, Java  
+- **Frameworks**: FastAPI, Node.js/Express, Spring Boot  
+- **Frontend**: React.js, Next.js, Tailwind CSS  
+- **APIs**: REST, GraphQL, WebSockets  
+
+</td>
+<td width="50%" valign="top">
 
 ### ☁️ Cloud & DevOps  
-- AWS (EC2, S3, Lambda, DynamoDB, SQS/SNS)  
-- Docker, Kubernetes, Terraform  
-- GitHub Actions, Jenkins, Ansible, NGINX  
+- **AWS**: Lambda, SageMaker, EC2, RDS, S3, DynamoDB  
+- **Deployment**: Docker, Kubernetes, Terraform  
+- **CI/CD**: GitHub Actions, Jenkins  
+- **Monitoring**: CloudWatch, Prometheus, ELK Stack  
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🗄️ Databases  
-- PostgreSQL, MySQL, MongoDB, Redis  
-- DynamoDB, Elasticsearch  
-
-</td>
-<td width="33%" valign="top">
-
-### 🧠 AI & ML  
-- TensorFlow, PyTorch, scikit-learn, OpenAI API  
-- ML pipelines, anomaly detection, recommender systems  
+### 🗄️ Data & Databases  
+- **SQL**: PostgreSQL, MySQL  
+- **NoSQL**: MongoDB, Redis, DynamoDB  
+- **Big Data**: Spark, Hadoop  
+- **Data Tools**: Apache Kafka, Airflow  
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🛡️ Methodologies  
-- Microservices & Serverless  
-- Modular/Event-Driven Design  
-- TDD, Agile/Scrum, Pair Programming  
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### 📨 Messaging & Streaming  
-- Apache Kafka, RabbitMQ, AWS SQS/SNS  
-
-</td>
-<td width="33%" valign="top">
-
-### 🧪 Testing & QA  
-- Jest, Supertest, JUnit, Mockito  
-
-</td>
-<td width="33%" valign="top">
-
-### 🛠️ Tooling  
-- Git, GitHub, IntelliJ IDEA, VS Code, Jira, Postman  
+### 🛠️ MLOps & Production  
+- **Model Management**: MLflow, Weights & Biases  
+- **Serving**: FastAPI, TensorFlow Serving, TorchServe  
+- **Optimization**: Quantization, pruning, distillation  
+- **Testing**: pytest, unittest, data validation  
 
 </td>
 </tr>
@@ -116,15 +107,26 @@
 
 ---
 
-## 🎨 What I Love to Build  
+## 🎯 What I Build  
 
 <div align="center">
 
-| 🚀 Real-Time Systems | ☁️ Scalable APIs | 🧬 Cloud Automation | 🤖 AI-Powered Features | 🛠️ Developer Tooling |
+| 🤖 GenAI Applications | 🧠 ML Systems | 📊 Data Pipelines | ⚡ Real-Time APIs | 🚀 AI Infrastructure |
 |:---:|:---:|:---:|:---:|:---:|
-| Live dashboards, chat apps, notifications | REST, GraphQL, WebSockets | CI/CD, infra-as-code | Bots, recommendations, analytics | Templates, CLI tools, docs generators |
+| Chatbots, copilots, content generation | Recommendation engines, anomaly detection | ETL, feature stores, analytics | FastAPI microservices, GraphQL endpoints | MLOps, model serving, auto-scaling |
 
 </div>
+
+---
+
+## 🏆 Expertise Highlights  
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Specialty-LLM%20Integration%20%26%20RAG-0093D9?style=flat-square&logo=openai">
+  <img src="https://img.shields.io/badge/Specialty-Production%20ML-FF6B35?style=flat-square&logo=tensorflow">
+  <img src="https://img.shields.io/badge/Specialty-Full%20Stack%20AI-4D5C6D?style=flat-square&logo=python">
+  <img src="https://img.shields.io/badge/Specialty-Cloud%20Architecture-FF9900?style=flat-square&logo=amazonaws">
+</p>
 
 ---
 
@@ -132,9 +134,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-yellow?logo=amazonaws&style=for-the-badge">
-  <img src="https://img.shields.io/badge/NPTEL-Soft%20Skills-green?logo=nptel&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Accenture-Digital%20Skills%20for%20Work%20and%20Life-ffb700?logo=accenture&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Coursera-Python%20Basics-blue?logo=coursera&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Specialization-Machine%20Learning-blue?logo=coursera&style=for-the-badge">
+  <img src="https://img.shields.io/badge/NPTEL-AI%20%26%20ML-green?logo=education&style=for-the-badge">
 </p>
 
 ---
@@ -157,14 +158,14 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=S-Ananth7&style=flat-square&color=brightgreen" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=S-Ananth7&style=flat-square&color=00D9FF" alt="profile views" />
 </p>
 
 ---
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Made%20with-GitHub%20Copilot-10cfc9?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Made%20with-GenAI%20%2B%20Code-00D9FF?style=for-the-badge&logo=github" />
   <br>
-  <b>“Innovate. Automate. Scale. Repeat.”</b>
+  <b>"Intelligence at Scale. Code with Purpose."</b>
 </p>
